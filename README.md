@@ -36,10 +36,9 @@ The different modes allow users to select the processing characteristics best su
 
 - Windows operating system (64 Bit).
 - .NET Framework 4.8.1.
-- Sound card with audio input and output.
+- A sound card is required for both receiving and playing back the processed audio.
 - Audio source providing the received SSB signal (e.g. SDR receiver, transceiver or external receiver).
 
-A sound card is required for both receiving and playing back the processed audio.
 
 ### Building from Source
 
