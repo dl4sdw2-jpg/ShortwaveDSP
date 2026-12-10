@@ -41,19 +41,19 @@ The different modes allow users to select the processing characteristics best su
 
 A sound card is required for both receiving and playing back the processed audio.
 
-## Building from Source
+### Building from Source
 
-Shortwave DSP is written entirely in **C#** and requires **.NET Framework 4.8.1**.
+The application can be built using the free **Visual Studio Community Edition**. No paid development tools or Visual Studio editions are required.
 
-The application can be compiled using the free **Visual Studio Community Edition**.
-
-1. Clone or download this repository.
+1. Clone or download this repository to your computer.
 2. Open the solution file (`.sln`) in Visual Studio.
-3. Make sure the .NET Framework 4.8.1 development tools are installed.
-4. Build the solution using the desired configuration (Debug or Release).
-5. Run the compiled application.
+3. Make sure the **.NET Framework 4.8.1 Developer Pack** is installed.
+4. Select the desired build configuration (`Debug` or `Release`).
+5. Build the solution using **Build → Build Solution**.
+6. After a successful build, the executable (`.exe`) can be found in the `bin\Debug` or `bin\Release` folder of the project, depending on the selected configuration.
+7. To run the application, either start it directly from that folder or copy the executable and **all required DLL files** to another directory of your choice. Make sure that all required DLLs are kept in the same directory as the executable.
 
-No precompiled binaries are provided. Shortwave DSP is distributed exclusively as open-source source code.
+**Please note:** This repository provides source code only. No precompiled executable is distributed. Users must compile the application themselves before running it.
 
 ## License
 
